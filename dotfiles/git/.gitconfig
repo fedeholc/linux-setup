@@ -1,5 +1,9 @@
 [user]
-	name = fedeholc
+	name = Federico Holc
 	email = federicoholc@gmail.com
-[color]
-	ui = auto
+[init]
+	defaultBranch = main
+[diff]
+	tool = vscode
+[difftool "vscode"]
+	cmd = code --wait --diff \"$LOCAL\" \"$REMOTE\"

@@ -20,26 +20,18 @@ ok
 - local send https://localsend.org/download
 
 - herdr
-
+- vite+ https://viteplus.dev/guide/
 - glow (visualizador de markdown en la terminal) https://github.com/charmbracelet/glow
 
 - marktext [MarkText — The Markdown editor that gets out of your way](https://marktext.me/#download)
 
-  
   pendientes:
 
 - syncthing / resilio
-
 - brave
-
 - chromebeta
-
-- kitty
-
 - lazyvim
-
 - tmux
-
 - ghostty
   fonts?
 

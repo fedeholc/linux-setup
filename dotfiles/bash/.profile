@@ -26,6 +26,11 @@ if [ -d "$HOME/.local/bin" ] ; then
     PATH="$HOME/.local/bin:$PATH"
 fi
 
+#FreeFileSync: ensure the freefilesync symlink will be found:
+export PATH=$PATH:/home/fede/.local/bin
 
-# Added by Antigravity CLI installer
-export PATH="/home/fede/.local/bin:$PATH"
+export PATH=$PATH:/usr/local/go/bin
+. "$HOME/.cargo/env"
+
+# Vite+ bin (https://viteplus.dev)
+. "$HOME/.vite-plus/env"
