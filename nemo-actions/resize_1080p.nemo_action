@@ -1,0 +1,7 @@
+[Nemo Action]
+Name=Redimensionar a 1080p max
+Comment=Escala la imagen para que su lado mayor no supere los 1080px
+Exec=/home/fede/.local/share/nemo/actions/resize_1080p.sh %F
+Icon-Name=image-crop
+Selection=s
+Extensions=jpg;jpeg;png;webp;bmp;JPG;JPEG;PNG;WEBP;BMP;
