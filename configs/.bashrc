@@ -125,9 +125,9 @@ parse_git_branch() {
 PROMPT_COMMAND='PS1="\u@\h \[\e[33m\]\w \[\e[91m\]\$(parse_git_branch)\[\e[00m\]$ "'
 
 
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+# export NVM_DIR="$HOME/.nvm"
+# [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+# [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 
 export PATH="$HOME/repos/linux-setup/shortcuts:$PATH"
@@ -167,3 +167,16 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
+
+# oc: run opencode non-interactively with a prompt and print result to terminal
+oc() {
+  opencode run "$@"
+}
+
+# ocp: run opencode in plan mode (read-only, produces a plan)
+ocp() {
+  opencode run --agent plan "$@"
+}
+
+export PATH=/home/fede/repos/linux-setup/shortcuts:$PATH
+export PATH=/home/fede/repos/linux-setup/scripts:$PATH
